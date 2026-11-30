@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dihaadi · Pitch Deck</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', 'Nirmala UI', sans-serif; color: #2b1a0e; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+section { width: 1280px; height: 720px; padding: 56px 72px; background: #fff8ee; page-break-after: always; position: relative; overflow: hidden; border-top: 14px solid #c2410c; }
+h1 { font-size: 76px; color: #c2410c; line-height: 1.1; }
+h2 { font-size: 40px; margin-bottom: 26px; line-height: 1.2; }
+.tag { font-size: 16px; letter-spacing: 2px; text-transform: uppercase; color: #c2410c; font-weight: 700; margin-bottom: 8px; }
+p, li, td, th { font-size: 23px; line-height: 1.45; }
+ul, ol { padding-left: 28px; } li { margin-bottom: 11px; }
+.quote { background: #ffedd5; border-left: 8px solid #c2410c; padding: 18px 24px; font-size: 25px; margin: 18px 0; }
+table { width: 100%; border-collapse: collapse; } td, th { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid #ddc8ad; font-size: 20px; }
+th { color: #c2410c; }
+.note { position: absolute; left: 72px; right: 72px; bottom: 28px; font-size: 14px; color: #6f5a48; }
+.tight td, .tight th { font-size: 18px; padding: 8px 12px; }
+</style></head><body>
+
+<section style="padding-top:170px">
+  <h1>दिहाड़ी · Dihaadi</h1>
+  <p style="font-size:34px;margin-top:18px">A voice wage diary for India's daily-wage workers</p>
+  <p style="font-size:26px;margin-top:10px">बोलो काम, बनाओ हिसाब — speak your work, build your account</p>
+  <p style="margin-top:60px">Theme: Livelihoods and small business · Scaler × Flow, Build for Bharat · Abhishek Kumar</p>
+</section>
+
+<section>
+  <div class="tag">1 · Problem and solution</div>
+  <h2>The problem: wages live only in memory</h2>
+  <ul>
+    <li><b>Who:</b> daily-wage workers paid in cash, such as masons, helpers, loaders, domestic and farm workers.</li>
+    <li>The rate is agreed by word of mouth. Days, half-days, overtime, advances and pending money are often not written down by the worker.</li>
+    <li>At settlement it is the worker's memory against the contractor's claim. "22 days" can become "17 days".</li>
+    <li>It can go wrong every day, because every unrecorded day can be disputed later.</li>
+    <li>Ledger apps expect typing and are designed around the person who runs the business, not the worker who is owed.</li>
+  </ul>
+  <div class="quote">Example: Raju, a mason in Gurugram, works for two employers on several sites. He speaks fluently but does not comfortably type, and he is tired when the day ends.</div>
+</section>
+
+<section>
+  <div class="tag">1 · Problem and solution</div>
+  <h2>The solution: say the day, hear it back, say "haan"</h2>
+  <div class="quote">"आज शर्मा जी के यहां पूरा दिन काम किया, 650 तय हुआ, 200 एडवांस मिला"</div>
+  <ol>
+    <li>The worker taps one button and speaks in Hindi or Hinglish.</li>
+    <li>Dihaadi finds the employer, date, day type, wage, payment and advance.</li>
+    <li>It reads the entry back: "₹650 tay, ₹200 advance mila, ₹450 baaki. Sahi hai?"</li>
+    <li>The mic reopens by itself. "haan" saves it; "nahi" lets the worker say only the fix.</li>
+    <li>Anytime: "Sharma ji pe kitna baaki hai?" is answered aloud.</li>
+    <li>At settlement: "Sharma ji ka hisaab banao" makes a dated summary to share on WhatsApp.</li>
+  </ol>
+  <p style="margin-top:14px"><b>Voice is the main interface:</b> logging, confirming, correcting, asking and undo are all done by speaking. Buttons are the backup.</p>
+</section>
+
+<section>
+  <div class="tag">1 · Problem and solution</div>
+  <h2>Built for what goes wrong</h2>
+  <table>
+    <tr><th>Situation</th><th>What Dihaadi does</th></tr>
+    <tr><td>Wage or employer not said</td><td>Asks only for the missing detail; offers the last wage</td></tr>
+    <tr><td>"6500" heard instead of "650"</td><td>Asks: ₹6,500 bola ya ₹650?</td></tr>
+    <tr><td>Sarma ji, शर्मा जी, Sharma sahab</td><td>Matches the same employer; asks if two names are close</td></tr>
+    <tr><td>Number words and mixed language</td><td>Understands "saade chhe sau", "डेढ़ सौ", "six fifty"</td></tr>
+    <tr><td>Wrong entry</td><td>"650 nahi 700" changes one field; "galti ho gayi" undoes after confirmation</td></tr>
+    <tr><td>Noise, low confidence</td><td>Asks again once, then shows big buttons and a number pad</td></tr>
+    <tr><td>No mic or no speech support</td><td>Text box and buttons; replies are still spoken where the device has a voice</td></tr>
+  </table>
+  <p style="margin-top:20px">Automated tests cover number words, name matching, the parser and full conversations. Real-world accent and noise testing with workers is still to be done.</p>
+</section>
+
+<section>
+  <div class="tag">2 · Who it is for</div>
+  <h2>Users, and how many there could be</h2>
+  <table>
+    <tr><th>Group</th><th>Size</th></tr>
+    <tr><td><b>Widest group:</b> unorganised workers (e-Shram registrations; not all are daily-wage)</td><td>31.89 crore (as on 18 Aug 2026)</td></tr>
+    <tr><td><b>Core group:</b> construction workers registered with state welfare boards (registered only)</td><td>About 5.7 crore (as on 30 Jun 2024)</td></tr>
+    <tr><td><b>First users:</b> migrant construction workers in Gurugram with a smartphone, who speak Hindi or Hinglish</td><td>Pilot target: 100 workers</td></tr>
+  </table>
+  <ul style="margin-top:24px">
+    <li><b>Also helped:</b> worker unions, NGOs and labour helplines that need a clear timeline in a wage dispute, and fair contractors who want fewer arguments.</li>
+    <li><b>Welfare access:</b> a dated list of days can help a worker ask for the 90-day work certificate. It does not replace the attested certificate.</li>
+    <li>These figures show the scale of the sector. They are not a forecast of how many people will use Dihaadi.</li>
+  </ul>
+  <div class="note">Sources: PIB factsheet, August 2026 (static.pib.gov.in, doc_9692_20260825); Ministry of Labour and Employment releases on state construction welfare board registrations (pib.gov.in).</div>
+</section>
+
+<section>
+  <div class="tag">3 · What it depends on</div>
+  <h2>Services we use, and what happens if they fail</h2>
+  <table class="tight">
+    <tr><th>Dependency</th><th>Cost today</th><th>If it gets costly or stops</th></tr>
+    <tr><td>Browser speech recognition (Web Speech API, hi-IN; Chrome)</td><td>No fee to us; no service guarantee; usually needs internet</td><td>Text box, buttons and number pad keep working. Next: swap the one speech module for Bhashini or a self-hosted Indian-language model (not yet integrated)</td></tr>
+    <tr><td>Browser speech output (speechSynthesis)</td><td>No fee; voice quality varies by device</td><td>Every reply is also shown on screen. Next: recorded or server-generated Hindi audio</td></tr>
+    <tr><td>Claude (claude-haiku-5-5), <b>optional</b></td><td>Pay per use: $0.10 input / $0.50 output per million tokens for short prompts</td><td>Already handled: without a key, on error or on timeout, the built-in parser does the work</td></tr>
+    <tr><td>Web hosting (any Docker host)</td><td>Small; can start on a free tier</td><td>The same container runs on another host</td></tr>
+    <tr><td>Browser storage for the diary</td><td>Free</td><td>Risk: clearing the browser or losing the phone loses data. Next: optional encrypted backup</td></tr>
+  </table>
+  <p style="margin-top:20px"><b>Our core safeguard:</b> understanding, wage arithmetic and conversation run in our own code. The app starts with no secret keys.</p>
+</section>
+
+<section>
+  <div class="tag">3 · What it depends on</div>
+  <h2>Privacy, trust and honest limits</h2>
+  <ul>
+    <li>The diary is stored in the worker's own browser. Sharing happens only when the worker chooses to.</li>
+    <li>The browser's speech service may send audio online. With the AI parser on, the sentence and employer names are sent to Anthropic. Workers must be told this simply.</li>
+    <li>A worker's own record is supporting evidence, not legal proof. A contractor may not accept it.</li>
+    <li>The prototype saves the transcript of each entry. It does not yet record voice clips.</li>
+    <li>It works offline for saved accounts once the page is open, but loading the page and voice recognition need a connection. Installable offline use is future work.</li>
+    <li>The built-in parser handles common wage sentences, not every phrasing.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="tag">4 · Launch plan</div>
+  <h2>Reaching the first users, then growing</h2>
+  <table>
+    <tr><th>Stage</th><th>What we do</th></tr>
+    <tr><td><b>Weeks 1–4: Listen</b></td><td>Find one migrant-worker NGO or union in Gurugram. Sit with 15–20 workers at labour chowks and sites, test real accents and noise, and fix what fails.</td></tr>
+    <tr><td><b>Weeks 5–12: Pilot</b></td><td>100 workers over 8 weeks, onboarded by NGO volunteers in a 5-minute spoken demo. Survey unpaid dues for the past 3 months first.</td></tr>
+    <tr><td><b>Months 4–6: Spread</b></td><td>Worker-to-worker referral using the WhatsApp Hisaab card, which carries the Dihaadi name. Add labour helplines. Add contractor acknowledgement of entries.</td></tr>
+    <tr><td><b>Months 6–12: Grow</b></td><td>More languages and cities, a phone-call (IVR) version for basic phones, and backup.</td></tr>
+  </table>
+  <p style="margin-top:20px"><b>Who pays:</b> free for workers. We will test funding from NGO and CSR partners, and paid dashboards for organisations only with each worker's consent. This is not yet validated.</p>
+</section>
+
+<section>
+  <div class="tag">4 · Launch plan</div>
+  <h2>How we will know it works (pilot targets)</h2>
+  <ul>
+    <li><b>Adoption:</b> 60% of workers log at least 4 days a week by week 4.</li>
+    <li><b>Ease:</b> median entry time under 20 seconds, and 90% of entries saved without correction.</li>
+    <li><b>Money:</b> 30% less unpaid dues per worker than the 3-month baseline.</li>
+    <li><b>Use:</b> at least 25 settlements where a Hisaab card helped agree the amount.</li>
+    <li><b>Access:</b> at least 10 workers use their day list when applying to a welfare scheme.</li>
+  </ul>
+  <div class="quote"><b>Main risk:</b> contractors may not trust a record kept only by the worker, and some workers may fear showing it. The pilot tests this first, with voice or OTP acknowledgement by contractors and NGO-led dispute support.</div>
+  <p>These are targets for a pilot that has not started. They are not results.</p>
+</section>
+</body></html>
